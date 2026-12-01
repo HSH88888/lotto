@@ -914,12 +914,12 @@ renderPicker();
     /* 구형 UV는 세로가 2배로 늘어나므로 원판·숫자를 2:1로 되돌려 그린다 */
     g.save();
     g.translate(W/2, H/2);
-    g.beginPath(); g.ellipse(0, 0, 42, 84, 0, 0, Math.PI*2);
+    g.beginPath(); g.ellipse(0, 0, 40, 160, 0, 0, Math.PI*2);
     g.fillStyle = '#fdfdf6'; g.fill();
     g.strokeStyle = 'rgba(0,0,0,.16)'; g.lineWidth = 4; g.stroke();
-    g.scale(1, 2);
+    g.scale(1, 4);
     g.fillStyle = '#12151a';
-    g.font = '900 ' + (n > 9 ? 70 : 76) + 'px -apple-system,"Segoe UI",Roboto,"Noto Sans KR",sans-serif';
+    g.font = '900 ' + (n > 9 ? 54 : 58) + 'px -apple-system,"Segoe UI",Roboto,"Noto Sans KR",sans-serif';
     g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(String(n), 0, 2);
     g.restore();
